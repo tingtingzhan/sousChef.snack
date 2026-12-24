@@ -1,0 +1,19 @@
+Package: sousChef.snack
+Type: Package
+Title: sousChef.snack
+Version: 0.1.0
+Date: 2026-12-23
+Description: Objects of S4 class 'nutrition' for package 'sousChef'. 
+Authors@R: c(person(given = "Tingting", family = "Zhan", role = c("aut", "cre"), email = "tingtingzhan@gmail.com"))
+Language: en-US
+Encoding: UTF-8
+License: GPL-2
+Depends: R (>= 4.6), sousChef.nutrition, sousChef.tool
+Imports: cli
+Remotes:
+  tingtingzhan/sousChef.nutrition,
+  tingtingzhan/sousChef.tool
+Config/roxygen2/version: 8.1.2
+Config/roxygen2/markdown: TRUE
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
