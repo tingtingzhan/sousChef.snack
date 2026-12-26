@@ -145,7 +145,8 @@ TraderJoes_blueberry_scone <- \() nutrition(
   protein = 4,
   tool = list(
     PhilipsHD9867(
-      fahrenheit = 300, minute = 15 # confirmed!!
+      fahrenheit = 300, minute = 15, # confirmed!!
+      cooling = 'Let stand for 3min' # confirmed!!
     )
   ),
   pros = 'Not sweet; super nice!'
@@ -163,7 +164,8 @@ TraderJoes_pumkin_ginger_scone <- \() nutrition(
   protein = 4,
   tool = list(
     PhilipsHD9867(
-      fahrenheit = 300, minute = 15 # confirmed!!
+      fahrenheit = 300, minute = 15, # confirmed!!
+      cooling = 'Let stand for 3min' # confirmed!!
     )
   ),
   superior = 'TraderJoes_blueberry_scone',

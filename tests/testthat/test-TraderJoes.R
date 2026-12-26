@@ -1,5 +1,5 @@
 
-if (interactive()) {
+#if (interactive()) {
   # devtools::test() error; why?
   expect_no_condition(object = {
     ls(
@@ -10,4 +10,4 @@ if (interactive()) {
       sort_by(c('fat', 'sugar')) |>
       print()
   })
-}
+#}
